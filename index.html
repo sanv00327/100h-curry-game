@@ -352,7 +352,7 @@
 
       <!-- 5-Stage Roadmap Preview -->
       <div class="rounded-xl bg-[#FDF8F2] border border-[#EBD9C8] p-3 space-y-1.5">
-        <div class="text-xs font-extrabold text-[#4A2C1D]">2. Five 100-Hour Craft Stages (~3–4 Min High-Challenge Run)</div>
+        <div class="text-xs font-extrabold text-[#4A2C1D]">2. Five 100-Hour Craft Stages (5 × 20s = 100 Seconds Challenge!)</div>
         <div class="grid grid-cols-5 gap-1.5 text-center text-[11px] sm:text-xs font-bold">
           <div class="p-2 rounded-lg bg-white border border-[#EBD9C8]">
             <div class="text-[#C85A17]">Stage 1</div>
@@ -401,7 +401,7 @@
 
         <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-extrabold">
           <div class="px-2.5 py-1.5 rounded-xl bg-[#FDF4EC] border border-[#EBD9C8]">
-            ⏱ <span id="hudTimer" class="text-[#C85A17]">25.0</span>s
+            ⏱ <span id="hudTimer" class="text-[#C85A17]">20.0</span>s
           </div>
           <div class="px-2.5 py-1.5 rounded-xl bg-[#FDF4EC] border border-[#EBD9C8]">
             🍲 <span id="hudHours" class="text-[#4A2C1D]">0</span>/<span id="hudTargetHours">20</span>H
@@ -734,12 +734,12 @@
           name: '0H → 20H',
           startH: 0,
           targetH: 20,
-          duration: 40,
-          spawnBase: 0.44,
-          speedBase: 185,
+          duration: 20,
+          spawnBase: 0.40,
+          speedBase: 195,
           wind: 0,
           windShift: false,
-          hazardRatio: 0.32,
+          hazardRatio: 0.30,
           hitHourLoss: 0,
           bgTop: '#FFF9F0',
           bgMid: '#FCEAD7',
@@ -747,15 +747,15 @@
           lore: 'Step 1 Complete! 100 Hours Curry slow-sautes fresh onion, carrot, garlic, ginger, tomato, apple, banana, mango & potato for rich natural sweetness.',
           nextHint: 'Up Next [Stage 2 · 20H → 45H]: Faster drops and swaying Snooze Pillows join the kitchen!',
           goodPool: [
-            { emoji: '🧅', label: 'Onion', hours: 1.5, pts: 16 },
-            { emoji: '🥕', label: 'Carrot', hours: 1.5, pts: 16 },
-            { emoji: '🧄', label: 'Garlic', hours: 1.6, pts: 18 },
-            { emoji: '🫚', label: 'Ginger', hours: 1.6, pts: 18 },
-            { emoji: '🍅', label: 'Tomato', hours: 1.5, pts: 16 },
-            { emoji: '🍎', label: 'Apple', hours: 1.5, pts: 16 },
-            { emoji: '🍌', label: 'Banana', hours: 1.6, pts: 18 },
-            { emoji: '🥭', label: 'Mango', hours: 1.7, pts: 20 },
-            { emoji: '🥔', label: 'Potato', hours: 1.6, pts: 17 }
+            { emoji: '🧅', label: 'Onion', hours: 2.1, pts: 16 },
+            { emoji: '🥕', label: 'Carrot', hours: 2.1, pts: 16 },
+            { emoji: '🧄', label: 'Garlic', hours: 2.2, pts: 18 },
+            { emoji: '🫚', label: 'Ginger', hours: 2.2, pts: 18 },
+            { emoji: '🍅', label: 'Tomato', hours: 2.1, pts: 16 },
+            { emoji: '🍎', label: 'Apple', hours: 2.1, pts: 16 },
+            { emoji: '🍌', label: 'Banana', hours: 2.2, pts: 18 },
+            { emoji: '🥭', label: 'Mango', hours: 2.4, pts: 20 },
+            { emoji: '🥔', label: 'Potato', hours: 2.2, pts: 17 }
           ],
           badPool: [
             { emoji: '⏰', label: 'Snooze Alarm', pts: -18 },
@@ -767,28 +767,28 @@
           name: '20H → 45H',
           startH: 20,
           targetH: 45,
-          duration: 45,
-          spawnBase: 0.37,
-          speedBase: 218,
+          duration: 20,
+          spawnBase: 0.35,
+          speedBase: 225,
           wind: 0,
           windShift: false,
-          hazardRatio: 0.39,
+          hazardRatio: 0.36,
           hitHourLoss: 1.5,
           bgTop: '#FFF4E6',
           bgMid: '#F9DFC2',
           desc: 'Add tender beef, chicken oil & stock — dodge swaying Tomorrow Lah pillows!',
           lore: 'Step 2 Complete! Slow-simmered beef (Original) and velvety chicken oil (Butter) give our two signature bases deep umami.',
-          nextHint: 'Up Next [Stage 3 · 45H → 70H]: Shifting crosswinds reverse every 7s, and hits knock back simmer hours!',
+          nextHint: 'Up Next [Stage 3 · 45H → 70H]: Shifting crosswinds reverse every 6s, and hits knock back simmer hours!',
           goodPool: [
-            { emoji: '🥩', label: 'Simmered Beef', hours: 1.7, pts: 22 },
-            { emoji: '🍗', label: 'Chicken Oil', hours: 1.6, pts: 20 },
-            { emoji: '🍲', label: 'Rich Stock', hours: 1.9, pts: 25 },
-            { emoji: '🧅', label: 'Onion', hours: 1.5, pts: 18 },
-            { emoji: '🥔', label: 'Potato', hours: 1.5, pts: 18 },
-            { emoji: '🥕', label: 'Carrot', hours: 1.5, pts: 18 },
-            { emoji: '🧄', label: 'Garlic', hours: 1.6, pts: 20 },
-            { emoji: '🫚', label: 'Ginger', hours: 1.6, pts: 20 },
-            { emoji: '🔥', label: 'Golden Flame', hours: 1.0, pts: 35, special: 'fever' }
+            { emoji: '🥩', label: 'Simmered Beef', hours: 2.6, pts: 22 },
+            { emoji: '🍗', label: 'Chicken Oil', hours: 2.5, pts: 20 },
+            { emoji: '🍲', label: 'Rich Stock', hours: 2.8, pts: 25 },
+            { emoji: '🧅', label: 'Onion', hours: 2.3, pts: 18 },
+            { emoji: '🥔', label: 'Potato', hours: 2.3, pts: 18 },
+            { emoji: '🥕', label: 'Carrot', hours: 2.3, pts: 18 },
+            { emoji: '🧄', label: 'Garlic', hours: 2.4, pts: 20 },
+            { emoji: '🫚', label: 'Ginger', hours: 2.4, pts: 20 },
+            { emoji: '🔥', label: 'Golden Flame', hours: 1.8, pts: 35, special: 'fever' }
           ],
           badPool: [
             { emoji: '🛏️', label: 'Snooze Pillow', pts: -20, sway: true },
@@ -801,28 +801,28 @@
           name: '45H → 70H',
           startH: 45,
           targetH: 70,
-          duration: 50,
-          spawnBase: 0.32,
-          speedBase: 248,
+          duration: 20,
+          spawnBase: 0.31,
+          speedBase: 255,
           wind: 64,
           windShift: true,
-          hazardRatio: 0.44,
+          hazardRatio: 0.42,
           hitHourLoss: 2.0,
           bgTop: '#FFEFDC',
           bgMid: '#F5CEAA',
-          desc: 'Shifting crosswinds! Grab 20+ spices, garlic chili oil & crumbs — time your 100H Blast!',
+          desc: 'Shifting crosswinds! Grab 20+ spices, garlic chili oil & fruits — time your 100H Blast!',
           lore: 'Step 3 Complete! Over 20 selected spices simmer for 10+ hours — plus free table-side Garlic Chili Oil & Crispy Garlic Crumbs in-store!',
           nextHint: 'Up Next [Stage 4 · 70H → 90H]: High-speed Deadline Bombs & Rush Shortcuts! Grab 🍮 Pudding to heal +1 Heart!',
           goodPool: [
-            { emoji: '🌿', label: '20+ Spices', hours: 1.5, pts: 24 },
-            { emoji: '🌶️', label: 'Garlic Chili Oil', hours: 1.7, pts: 28 },
-            { emoji: '🧄', label: 'Garlic', hours: 1.6, pts: 25 },
-            { emoji: '🫚', label: 'Ginger', hours: 1.6, pts: 25 },
-            { emoji: '🍅', label: 'Tomato', hours: 1.5, pts: 22 },
-            { emoji: '🍎', label: 'Apple', hours: 1.5, pts: 22 },
-            { emoji: '🍌', label: 'Banana', hours: 1.6, pts: 24 },
-            { emoji: '🥭', label: 'Mango', hours: 1.7, pts: 26 },
-            { emoji: '🔥', label: 'Golden Flame', hours: 1.0, pts: 40, special: 'fever' }
+            { emoji: '🌿', label: '20+ Spices', hours: 2.5, pts: 24 },
+            { emoji: '🌶️', label: 'Garlic Chili Oil', hours: 2.8, pts: 28 },
+            { emoji: '🧄', label: 'Garlic', hours: 2.5, pts: 25 },
+            { emoji: '🫚', label: 'Ginger', hours: 2.5, pts: 25 },
+            { emoji: '🍅', label: 'Tomato', hours: 2.4, pts: 22 },
+            { emoji: '🍎', label: 'Apple', hours: 2.4, pts: 22 },
+            { emoji: '🍌', label: 'Banana', hours: 2.5, pts: 24 },
+            { emoji: '🥭', label: 'Mango', hours: 2.7, pts: 26 },
+            { emoji: '🔥', label: 'Golden Flame', hours: 1.8, pts: 40, special: 'fever' }
           ],
           badPool: [
             { emoji: '🛏️', label: 'Snooze Pillow', pts: -22, sway: true },
@@ -835,27 +835,27 @@
           name: '70H → 90H',
           startH: 70,
           targetH: 90,
-          duration: 50,
+          duration: 20,
           spawnBase: 0.28,
-          speedBase: 278,
+          speedBase: 280,
           wind: -72,
           windShift: true,
-          hazardRatio: 0.49,
-          hitHourLoss: 2.5,
+          hazardRatio: 0.46,
+          hitHourLoss: 2.0,
           bgTop: '#F3F4F9',
           bgMid: '#E3D7CE',
           desc: '100H Maturation Phase! Catch ❄️ Cold Aging drops & dodge ⏩ Rush Shortcuts & 💣 Bombs!',
           lore: 'Step 4 Complete! Resting and cold-maturing the curry blends fruit sweetness with deep spices — no shortcuts allowed in 100-hour craft.',
-          nextHint: 'FINAL STAGE [Stage 5 · 90H → 100H]: Procrastination Boss Waves drop every 9s — weave through gaps to hit 100H!',
+          nextHint: 'FINAL STAGE [Stage 5 · 90H → 100H]: Final 20-second Boss Sprint — weave through bomb waves to hit 100H!',
           goodPool: [
-            { emoji: '❄️', label: 'Cold Aging', hours: 1.4, pts: 28 },
-            { emoji: '🍯', label: 'Caramelized Base', hours: 1.4, pts: 28 },
-            { emoji: '🥭', label: 'Mango', hours: 1.3, pts: 26 },
-            { emoji: '🍌', label: 'Banana', hours: 1.3, pts: 26 },
-            { emoji: '🍎', label: 'Apple', hours: 1.3, pts: 26 },
-            { emoji: '🥔', label: 'Potato', hours: 1.3, pts: 26 },
-            { emoji: '🍮', label: 'Pudding +1❤️', hours: 0.8, pts: 40, special: 'heal' },
-            { emoji: '🔥', label: 'Golden Flame', hours: 0.8, pts: 40, special: 'fever' }
+            { emoji: '❄️', label: 'Cold Aging', hours: 2.2, pts: 28 },
+            { emoji: '🍯', label: 'Caramelized Base', hours: 2.3, pts: 28 },
+            { emoji: '🥭', label: 'Mango', hours: 2.1, pts: 26 },
+            { emoji: '🍌', label: 'Banana', hours: 2.0, pts: 26 },
+            { emoji: '🍎', label: 'Apple', hours: 2.0, pts: 26 },
+            { emoji: '🥔', label: 'Potato', hours: 2.1, pts: 26 },
+            { emoji: '🍮', label: 'Pudding +1❤️', hours: 1.5, pts: 40, special: 'heal' },
+            { emoji: '🔥', label: 'Golden Flame', hours: 1.5, pts: 40, special: 'fever' }
           ],
           badPool: [
             { emoji: '💣', label: 'Deadline Bomb', pts: -30, fast: true },
@@ -868,24 +868,24 @@
           name: '90H → 100H',
           startH: 90,
           targetH: 100,
-          duration: 55,
+          duration: 20,
           spawnBase: 0.24,
           speedBase: 308,
           wind: 82,
           windShift: true,
-          hazardRatio: 0.54,
-          hitHourLoss: 2.0,
+          hazardRatio: 0.50,
+          hitHourLoss: 1.5,
           bossWaves: true,
           bgTop: '#FFF6DC',
           bgMid: '#F8D49D',
-          desc: 'FINAL BOSS RUSH! Survive Boss Hazard Waves & grab Katsu + Champion Spoons to hit 100H!',
-          lore: '🎉 100 Hours Complete! Taste the real 2× Tokyo Kanda Curry Grand Prix Champion at MyTOWN KL or Plaza Mont Kiara!',
+          desc: 'FINAL 20s BOSS RUSH! Survive Boss Waves & grab Katsu + Champion Spoons to hit 100H!',
+          lore: '🎉 100 Hours Complete in 100 Seconds! Taste the real 2× Tokyo Kanda Curry Grand Prix Champion at MyTOWN KL!',
           nextHint: '',
           goodPool: [
-            { emoji: '🍗', label: 'Chicken Katsu', hours: 0.7, pts: 40 },
-            { emoji: '🏆', label: 'Champion Spoon', hours: 1.0, pts: 60 },
-            { emoji: '🍮', label: 'Pudding +1❤️', hours: 0.5, pts: 45, special: 'heal' },
-            { emoji: '🔥', label: 'Golden Flame', hours: 0.6, pts: 45, special: 'fever' }
+            { emoji: '🍗', label: 'Chicken Katsu', hours: 1.1, pts: 40 },
+            { emoji: '🏆', label: 'Champion Spoon', hours: 1.5, pts: 60 },
+            { emoji: '🍮', label: 'Pudding +1❤️', hours: 0.9, pts: 45, special: 'heal' },
+            { emoji: '🔥', label: 'Golden Flame', hours: 1.0, pts: 45, special: 'fever' }
           ],
           badPool: [
             { emoji: '💣', label: 'Deadline Bomb', pts: -32, fast: true },
@@ -1441,7 +1441,7 @@
 
         if (st.windShift) {
           windShiftAcc += dt;
-          if (windShiftAcc >= 7.0) {
+          if (windShiftAcc >= 6.0) {
             windShiftAcc = 0;
             activeWind = -activeWind;
             popups.push({ x: w / 2, y: 58, text: activeWind > 0 ? '💨 WIND SHIFT RIGHT ➔' : '⬅ WIND SHIFT LEFT 💨', good: false, life: 1.4 });
@@ -1450,7 +1450,7 @@
 
         if (st.bossWaves) {
           bossWaveAcc += dt;
-          if (bossWaveAcc >= 8.5) {
+          if (bossWaveAcc >= 7.5) {
             bossWaveAcc = 0;
             sfxBad();
             popups.push({ x: w / 2, y: 86, text: '⚠️ BOSS PROCRASTINATION WAVE!', good: false, life: 1.5 });
